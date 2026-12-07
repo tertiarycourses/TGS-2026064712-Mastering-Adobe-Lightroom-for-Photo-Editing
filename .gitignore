@@ -19,3 +19,7 @@ qa-renders/
 **/FG-*
 **/Assessment_Plan_*
 **/AP-*
+
+# Finder/iCloud conflict copies
+* [2-9].*
+* [2-9]

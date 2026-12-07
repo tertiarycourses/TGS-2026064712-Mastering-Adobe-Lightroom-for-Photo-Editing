@@ -1,6 +1,6 @@
 # Mastering Adobe Lightroom for Photo Editing - Learner Guide
 
-**Course Code:** TGS-2022015367 | **Version:** v12.0 | **Release:** 19 August 2026
+**Course Code:** TGS-2026064712 | **Version:** v12.1 | **Release:** 7 December 2026
 
 ## Introduction
 

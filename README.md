@@ -9,7 +9,7 @@ A visual, evidence-led courseware package for non-destructive Lightroom producti
 | Duration | 1 day / 8 hours, including 1 hour of assessment |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/casl-mastering-adobe-lightroom-for-photo-editing.html) |
 | Funding | Up to 70% course-fee funding for eligible learners and employers. Eligibility and terms apply; see the course page. |
-| Courseware version | v12.0 |
+| Courseware version | v12.1 |
 
 ## About the course
 
@@ -55,8 +55,8 @@ Learners explore digital-imagery techniques in Adobe Lightroom, evaluate digital
 ```text
 .
 ├── courseware/
-│   ├── WSQ - Master Trainer Slides - ... - v12.0.pptx
-│   ├── WSQ - Master Trainer Slides - ... - v12.0.pdf
+│   ├── WSQ - Master Trainer Slides - ... - v12.1.pptx
+│   ├── WSQ - Master Trainer Slides - ... - v12.1.pdf
 │   ├── LG-Mastering Adobe Lightroom for Photo Editing.docx
 │   ├── LG-Mastering Adobe Lightroom for Photo Editing.pdf
 │   ├── LP-Mastering Adobe Lightroom for Photo Editing.docx
@@ -66,8 +66,7 @@ Learners explore digital-imagery techniques in Adobe Lightroom, evaluate digital
 │   ├── ...
 │   └── Activity-07-.../
 ├── LG-Mastering Adobe Lightroom for Photo Editing.md
-├── SOURCE-COVERAGE-v12.0.md
-└── QA-ALIGNMENT-v12.0.md
+└── historical source-coverage and QA notes for the v12.0 release (previous code; see the Document Version Control Record)
 ```
 
 Each activity has its own self-contained folder with a scenario, role briefs, detailed workflow, worksheet, acceptance checklist, source images, and matching Markdown/PDF learner materials.

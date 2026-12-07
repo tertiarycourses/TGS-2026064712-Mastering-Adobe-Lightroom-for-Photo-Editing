@@ -1,3 +1,5 @@
+> Historical record of an earlier release, issued under the previous code TGS-2022015367. The course was re-coded to TGS-2026064712 in v12.1 (7 December 2026).
+
 # QA and Alignment Report - v12.0
 
 **Course:** Mastering Adobe Lightroom for Photo Editing

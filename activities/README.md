@@ -1,6 +1,6 @@
 # Course Activities - Mastering Adobe Lightroom for Photo Editing
 
-Course Code: TGS-2022015367 | Version v12.0 | 19 August 2026
+Course Code: TGS-2026064712 | Version v12.1 | 7 December 2026
 
 Each activity is self-contained and includes authorised source images, a realistic client scenario, detailed click-by-click Lightroom workflow, worksheet, and acceptance checklist in both Markdown and PDF.
 

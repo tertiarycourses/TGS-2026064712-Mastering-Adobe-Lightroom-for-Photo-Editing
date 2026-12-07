@@ -1,9 +1,9 @@
 # Activity 06 - Tourism Image Rescue: Detail, Removal, and AI Enhancement
 
 **Course:** Mastering Adobe Lightroom for Photo Editing
-**Course Code:** TGS-2022015367
+**Course Code:** TGS-2026064712
 **Alignment:** K1, K2, K4, K5, A2, A3
-**Version:** v12.0 | 19 August 2026
+**Version:** v12.1 | 7 December 2026
 
 ## Acceptance checklist
 

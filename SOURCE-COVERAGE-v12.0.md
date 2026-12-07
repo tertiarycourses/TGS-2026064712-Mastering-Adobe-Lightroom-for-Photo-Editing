@@ -1,3 +1,5 @@
+> Historical record of an earlier release, issued under the previous code TGS-2022015367. The course was re-coded to TGS-2026064712 in v12.1 (7 December 2026).
+
 # Source Coverage - v12.0
 
 Release date: 19 August 2026
